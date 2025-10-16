@@ -1,0 +1,37 @@
+# Compiled executable
+eren_game
+
+# High score file (optional - uncomment if you don't want to track scores)
+# eren_game_highscore.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# VS Code
+.vscode/
